@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temporizador Huevos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="container">
+        <h1>🍳 Temporizador para Cocer Huevos</h1>
+        <div class="opciones">
+            <button id="blando">Huevo Blando (4-6 min)</button>
+            <button id="medio">Huevo Medio (7-9 min)</button>
+            <button id="duro">Huevo Duro (10-12 min)</button>
+        </div>
+        <div id="timer-display" class="hidden">
+            <p id="status">Preparando...</p>
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <p id="time-left">00:00</p>
+            <button id="cancel">Cancelar</button>
+        </div>
+        <div id="finished" class="hidden">
+            <p>✅ ¡Tiempo terminado! Saca los huevos y enfríalos.</p>
+            <button id="reset">Reiniciar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

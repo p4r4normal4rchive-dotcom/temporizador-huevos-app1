@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #ffeb3b, #ffc107);
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #ff5722;
+}
+
+.opciones button {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 80%;
+}
+
+.opciones button:hover {
+    background: #45a049;
+}
+
+#timer-display, #finished {
+    margin-top: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+#progress-fill {
+    height: 100%;
+    background: linear-gradient(to right, #ff9800, #ff5722);
+    width: 0%;
+    transition: width 1s ease;
+}
+
+#time-left {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2196f3;
+}
+
+button#cancel, button#reset {
+    background: #f44336;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button#reset {
+    background: #2196f3;
+}
+
+.hidden {
+    display: none;
+}
